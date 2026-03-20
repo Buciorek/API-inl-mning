@@ -4,7 +4,7 @@ USE apiinlamning;
 CREATE TABLE IF NOT EXISTS uppgift1 (
     id INT AUTO_INCREMENT PRIMARY KEY,
     `first` VARCHAR(255) NOT NULL,
-    `second` TEXT NULL
+    `second` VARCHAR(255) NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS users (
